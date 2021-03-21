@@ -50,11 +50,11 @@ INTER-Mediator Directive Committee
 ## Future Development Plans
 
 ### Plans for Ver.8 and beyond
-To be able to prepare the equivalent of a trial VM with Docker
-Enabling the definition of batch processing
-Undo per field
-Enabling the use of web services and microservices as data sources
-Integrated testing at the sample application level using Selenium
+* To be able to prepare the equivalent of a trial VM with Docker
+* Enabling the definition of batch processing
+* Undo per field
+* Enabling the use of web services and microservices as data sources
+* Integrated testing at the sample application level using Selenium
 
 ## Recently Completed Versions
 
